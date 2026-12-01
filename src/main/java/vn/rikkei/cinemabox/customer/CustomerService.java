@@ -40,7 +40,7 @@ public class CustomerService {
             throw new BadRequestException("Phân trang không hợp lệ");
         }
         return PageResponse.from(
-                repo.findAll(PageRequest.of(page, size, Sort.by("id").ascending()))
+                repo.findAll(PageRequest.of(page, size, Sort.by("email").ascending()))
                         .map(CustomerResponse::from)
         );
     }

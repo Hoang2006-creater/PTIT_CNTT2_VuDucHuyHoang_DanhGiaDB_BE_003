@@ -27,7 +27,7 @@ public class CustomerController {
     @GetMapping
     public PageResponse<CustomerResponse> list(
             @RequestParam(defaultValue = "0") int page,
-            @RequestParam(defaultValue = "10") int size) {
+            @RequestParam(defaultValue = "8") int size) {
         return service.list(page, size);
     }
 }
